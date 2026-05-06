@@ -1,0 +1,136 @@
+
+---
+
+# HOWTOUSE.txt
+
+```text
+========================
+DEALDNS QUICK START
+========================
+
+1. INSTALL PYTHON
+-----------------
+
+Download Python 3:
+https://python.org
+
+Make sure:
+[✓] Add Python to PATH
+
+-----------------
+
+2. INSTALL REQUIREMENTS
+-----------------
+
+Open terminal or CMD:
+
+pip install dnspython pillow selenium geoip2 ssdeep py-tlsh idna
+
+-----------------
+
+3. RUN BASIC SCAN
+-----------------
+
+python3 dealdns.py google.com
+
+-----------------
+
+4. SAVE OUTPUT
+-----------------
+
+python3 dealdns.py google.com -o results.txt
+
+-----------------
+
+5. JSON OUTPUT
+-----------------
+
+python3 dealdns.py google.com -f json
+
+-----------------
+
+6. CSV OUTPUT
+-----------------
+
+python3 dealdns.py google.com -f csv
+
+-----------------
+
+7. SHOW ONLY REGISTERED DOMAINS
+-----------------
+
+python3 dealdns.py google.com --registered
+
+-----------------
+
+8. SHOW ONLY AVAILABLE DOMAINS
+-----------------
+
+python3 dealdns.py google.com --unregistered
+
+-----------------
+
+9. GEOIP LOOKUP
+-----------------
+
+python3 dealdns.py google.com --geoip
+
+-----------------
+
+10. WHOIS LOOKUP
+-----------------
+
+python3 dealdns.py google.com --whois
+
+-----------------
+
+11. HTTP/SMTP BANNERS
+-----------------
+
+python3 dealdns.py google.com --banners
+
+-----------------
+
+12. SCREENSHOT CAPTURE
+-----------------
+
+python3 dealdns.py google.com --phash --screenshots shots/
+
+-----------------
+
+13. EXPIRED DOMAIN HUNTING
+-----------------
+
+python3 dealdns.py google.com --expired
+
+-----------------
+
+14. FAST SCANNING
+-----------------
+
+python3 dealdns.py google.com --threads 100
+
+-----------------
+
+15. CUSTOM FUZZERS
+-----------------
+
+python3 dealdns.py google.com --fuzzers homoglyph,addition,omission
+
+-----------------
+
+16. EXPORT RESULTS
+-----------------
+
+python3 dealdns.py google.com -f json -o results.json
+
+-----------------
+
+17. HELP MENU
+-----------------
+
+python3 dealdns.py --help
+
+========================
+END
+========================
